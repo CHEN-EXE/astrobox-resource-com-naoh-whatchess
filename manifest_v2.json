@@ -27,14 +27,26 @@
   ],
   "downloads": {
     "xmb9p": {
-      "version": "1.1.0",
-      "file_name": "downloads/com.naoh.whatchess.release.1.1.0.rpk",
-      "versionCode": 2
+      "version": "1.2.0",
+      "file_name": "downloads/com.naoh.whatchess.release.1.2.0.rpk",
+      "versionCode": 3,
+      "updatelogs": [
+        {
+          "version": "1.2.0",
+          "content": "极速更新：对局页面大招既可以放出去也可以切换其他大招。"
+        }
+      ]
     },
     "xmb10p": {
-      "version": "1.1.0",
-      "file_name": "downloads/com.naoh.whatchess.release.1.1.0.rpk",
-      "versionCode": 2
+      "version": "1.2.0",
+      "file_name": "downloads/com.naoh.whatchess.release.1.2.0.rpk",
+      "versionCode": 3,
+      "updatelogs": [
+        {
+          "version": "1.2.0",
+          "content": "极速更新：对局页面大招既可以放出去也可以切换其他大招。"
+        }
+      ]
     }
   },
   "ext": {
