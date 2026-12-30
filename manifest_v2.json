@@ -3,10 +3,11 @@
     "id": "com.naoh.whatchess",
     "restype": "quick_app",
     "name": "胡闹象棋",
-    "description": "# 胡闹象棋\n根本没有这种象棋游戏？！支持多种模式，可以AI作战 可以双人对战 还能动多种大招一招清零 支持存储对战记录 棋盘支持调整放大 可以个性化调整AI难度和大招强度！\n# 双槽位，可以保存存档，下次还能接着玩\n支持双槽位存档，即使手环意外重启，游戏信息也会记录，支持覆盖存档，下次还能接着玩。\n# 设备支持\n小米手环9Pro，10Pro\n# 免责声明\n1. 本游戏是一款以中国象棋为基础的趣味娱乐游戏，包含特殊技能及创新玩法，部分规则与传统象棋有所不同。\n2. 本产品为付费游戏，购买后即可解锁对应游戏内容，请确认后再购买。\n3. 游戏内容仅供娱乐，不代表专业象棋竞技或教学。\n4. 游戏可能因设备兼容性、系统更新等原因出现异常，开发者将尽力维护。\n5. 未经授权，禁止破解、复制或传播本游戏。\n6.由于数字游戏内容的特殊性，购买成功并完成交付后，原则上不支持退款，请购买前谨慎确认。 法律法规另有规定或符合退款条件的除外。\n\n购买即表示您已了解以上说明。\n\n感谢支持《胡闹象棋》，祝您棋逢对手，胡闹到底！价格¥2.5",
+    "description": "# 胡闹象棋\n根本没有这种象棋游戏？！支持多种模式，可以AI作战 可以双人对战 还能动多种大招一招清零 支持存储对战记录 棋盘支持调整放大 可以个性化调整AI难度和大招强度！\n# 五槽位，可以保存存档，下次还能接着玩\n支持五槽位存档，即使手环意外重启，游戏信息也会记录，支持覆盖存档，下次还能接着玩。\n# 联机对战\n支持AstroLink模块联机对战。\n# 设备支持\n小米手环9Pro，10Pro\n# 免责声明\n1. 本游戏是一款以中国象棋为基础的趣味娱乐游戏，包含特殊技能及创新玩法，部分规则与传统象棋有所不同。\n2. 本产品为付费游戏，购买后即可解锁对应游戏内容，请确认后再购买。\n3. 游戏内容仅供娱乐，不代表专业象棋竞技或教学。\n4. 游戏可能因设备兼容性、系统更新等原因出现异常，开发者将尽力维护。\n5. 未经授权，禁止破解、复制或传播本游戏。\n6.由于数字游戏内容的特殊性，购买成功并完成交付后，原则上不支持退款，请购买前谨慎确认。 法律法规另有规定或符合退款条件的除外。\n7.联机需使用AstroLink模块，请自行安装，不提供教程。\n\n购买即表示您已了解以上说明。\n\n感谢支持《胡闹象棋》，祝您棋逢对手，胡闹到底！价格¥2.5 持续更新",
     "preview": [
       "media/腕上画板 (8).png",
       "media/腕上画板 (7).png",
+      "media/paintbanner.png",
       "media/腕上画板 (6).png"
     ],
     "icon": "media/圆角-file_00000000e11c9209942212c2f4bc2da1.webp",
@@ -27,10 +28,14 @@
   ],
   "downloads": {
     "xmb9p": {
-      "version": "1.2.0",
-      "file_name": "downloads/com.naoh.whatchess.release.1.2.0.rpk",
-      "versionCode": 3,
+      "version": "1.3.2",
+      "file_name": "downloads/com.naoh.whatchess.release.1.3.2.rpk",
+      "versionCode": 6,
       "updatelogs": [
+        {
+          "version": "1.3.2",
+          "content": "支持五槽位存档\n支持多机联机（AstroLink）\n优化其他问题"
+        },
         {
           "version": "1.2.0",
           "content": "极速更新：对局页面大招既可以放出去也可以切换其他大招。"
@@ -38,10 +43,14 @@
       ]
     },
     "xmb10p": {
-      "version": "1.2.0",
-      "file_name": "downloads/com.naoh.whatchess.release.1.2.0.rpk",
-      "versionCode": 3,
+      "version": "1.3.2",
+      "file_name": "downloads/com.naoh.whatchess.release.1.3.2.rpk",
+      "versionCode": 6,
       "updatelogs": [
+        {
+          "version": "1.3.2",
+          "content": "支持五槽位存档\n支持多机联机（AstroLink）\n优化其他问题"
+        },
         {
           "version": "1.2.0",
           "content": "极速更新：对局页面大招既可以放出去也可以切换其他大招。"
@@ -50,6 +59,14 @@
     }
   },
   "ext": {
-    "enableAstroBoxCreatorFeatures": true
+    "enableAstroBoxCreatorFeatures": true,
+    "bundledResources": {
+      "recommended": [
+        {
+          "type": "resource",
+          "id": "astrolink"
+        }
+      ]
+    }
   }
 }
